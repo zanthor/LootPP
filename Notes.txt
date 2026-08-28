@@ -1,0 +1,42 @@
+Loot Rules:
+Tracked on a per raid night basis each player has a Loot Index that starts at 0.
+Everyone rolls NEED if they need.  Greed/TMOG rolls are tracked *BUT* not counted in any loot priority considerations.
+
+Trash Loot Bind on Equip Items need to open a manual process where raiders can /roll and then they will follow standard rules.
+Boss Loot will be rolled for using the standard Blizzard interface and then traded manually if necessary following our standard rules.
+
+Standard Rules:
+Did more than 1 person roll on the item?
+* Yes
+	Evaluate Players Loot Index VS Other players that rolled on the item
+		Winner is Lowest Loot Index > Highest Roll
+* No
+	Player keeps item and receives +1 to their loot index
+
+Process Loot in the following Order:
+Weapons
+OffHand
+Trinket
+Tier Token
+Finger
+Neck
+Helm
+Shoulder
+Leg
+Hand
+Back
+Waist
+Wrist
+Feet
+
+If a loot item is received and we don't have a classification for it we need to activate a right click menu to allow classification for priority BEFORE processing any items.
+
+Configuration Considerations:
+INT iLvl for Tracking
+BOOL Track BOE
+INT Gear Track to Track (Veteran, Champion, Heroic, Mythic)
+Loot Classifications / Order
+
+Filter Considerations
+Bonus Roll items tracked BUT Excluded from any loot priority considerations.
+Personal Loot items do not need to be tracked in any way.
